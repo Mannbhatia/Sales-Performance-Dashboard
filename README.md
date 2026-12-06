@@ -80,9 +80,6 @@ The objective is to transform raw sales data into meaningful visual insights tha
 - Year-wise sales and profit comparison.
 - Profit percentage trends from 2009 to 2012.
 
-## Dashboard Preview
-
-![Sales Performance Dashboard](images/dashboard.png)
 
 ## Key Observations
 
